@@ -1,0 +1,171 @@
+# Généré par src/make_scenarios.py — ne pas modifier à la main.
+# Données TEST 2025-03-02 21:00 -> 2025-03-03 23:00 ; heure 15 = 2025-03-03 12:00 (plus forte baisse)
+name: 'TEST 2025-03-03 (24 h + 3 h de demarrage, forte baisse)'
+version: 1
+author: 'Projet TinyML 39'
+steps:
+  - wait-serial: 'PRET'
+  - set-control: { part-id: bmp1, name: pressure, value: 100811 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 17.3 }
+  - set-control: { part-id: bmp1, name: temperature, value: 17.3 }
+  - set-control: { part-id: dht1, name: humidity, value: 85.1 }
+  - wait-serial: 'ETAT,0,DEMARRAGE'
+  - set-control: { part-id: bmp1, name: pressure, value: 100890 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 17.7 }
+  - set-control: { part-id: bmp1, name: temperature, value: 17.7 }
+  - set-control: { part-id: dht1, name: humidity, value: 88.4 }
+  - wait-serial: 'ETAT,1,DEMARRAGE'
+  - set-control: { part-id: bmp1, name: pressure, value: 100918 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 16 }
+  - set-control: { part-id: bmp1, name: temperature, value: 16 }
+  - set-control: { part-id: dht1, name: humidity, value: 91.3 }
+  - wait-serial: 'ETAT,2,DEMARRAGE'
+  - set-control: { part-id: bmp1, name: pressure, value: 100886 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 16.9 }
+  - set-control: { part-id: bmp1, name: temperature, value: 16.9 }
+  - set-control: { part-id: dht1, name: humidity, value: 95.6 }
+  - wait-serial: 'ETAT,3,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100876 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 15.5 }
+  - set-control: { part-id: bmp1, name: temperature, value: 15.5 }
+  - set-control: { part-id: dht1, name: humidity, value: 96.4 }
+  - wait-serial: 'ETAT,4,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100804 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 15.5 }
+  - set-control: { part-id: bmp1, name: temperature, value: 15.5 }
+  - set-control: { part-id: dht1, name: humidity, value: 94.3 }
+  - wait-serial: 'ETAT,5,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100684 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 15.3 }
+  - set-control: { part-id: bmp1, name: temperature, value: 15.3 }
+  - set-control: { part-id: dht1, name: humidity, value: 90.7 }
+  - wait-serial: 'ETAT,6,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100597 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 14.6 }
+  - set-control: { part-id: bmp1, name: temperature, value: 14.6 }
+  - set-control: { part-id: dht1, name: humidity, value: 84.3 }
+  - wait-serial: 'ETAT,7,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100547 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 16.4 }
+  - set-control: { part-id: bmp1, name: temperature, value: 16.4 }
+  - set-control: { part-id: dht1, name: humidity, value: 78.3 }
+  - wait-serial: 'ETAT,8,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100594 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 16.8 }
+  - set-control: { part-id: bmp1, name: temperature, value: 16.8 }
+  - set-control: { part-id: dht1, name: humidity, value: 70.8 }
+  - wait-serial: 'ETAT,9,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100661 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 16.9 }
+  - set-control: { part-id: bmp1, name: temperature, value: 16.9 }
+  - set-control: { part-id: dht1, name: humidity, value: 71.1 }
+  - wait-serial: 'ETAT,10,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100695 }
+  - set-control: { part-id: ldr1, name: lux, value: 5438 }
+  - set-control: { part-id: dht1, name: temperature, value: 17.6 }
+  - set-control: { part-id: bmp1, name: temperature, value: 17.6 }
+  - set-control: { part-id: dht1, name: humidity, value: 74.2 }
+  - wait-serial: 'ETAT,11,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100741 }
+  - set-control: { part-id: ldr1, name: lux, value: 24508 }
+  - set-control: { part-id: dht1, name: temperature, value: 16.3 }
+  - set-control: { part-id: bmp1, name: temperature, value: 16.3 }
+  - set-control: { part-id: dht1, name: humidity, value: 73.4 }
+  - wait-serial: 'ETAT,12,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100790 }
+  - set-control: { part-id: ldr1, name: lux, value: 47942 }
+  - set-control: { part-id: dht1, name: temperature, value: 19.3 }
+  - set-control: { part-id: bmp1, name: temperature, value: 19.3 }
+  - set-control: { part-id: dht1, name: humidity, value: 51.7 }
+  - wait-serial: 'ETAT,13,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100695 }
+  - set-control: { part-id: ldr1, name: lux, value: 67234 }
+  - set-control: { part-id: dht1, name: temperature, value: 22.4 }
+  - set-control: { part-id: bmp1, name: temperature, value: 22.4 }
+  - set-control: { part-id: dht1, name: humidity, value: 44.7 }
+  - wait-serial: 'ETAT,14,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100631 }
+  - set-control: { part-id: ldr1, name: lux, value: 80626 }
+  - set-control: { part-id: dht1, name: temperature, value: 24.5 }
+  - set-control: { part-id: bmp1, name: temperature, value: 24.5 }
+  - set-control: { part-id: dht1, name: humidity, value: 34.7 }
+  - wait-serial: 'ETAT,15,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100503 }
+  - set-control: { part-id: ldr1, name: lux, value: 79053 }
+  - set-control: { part-id: dht1, name: temperature, value: 24.3 }
+  - set-control: { part-id: bmp1, name: temperature, value: 24.3 }
+  - set-control: { part-id: dht1, name: humidity, value: 36.3 }
+  - delay: 300ms
+  - take-screenshot: { part-id: oled1, save-to: 'screenshots/oled_forte_baisse.png' }
+  - wait-serial: 'ETAT,16,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100373 }
+  - set-control: { part-id: ldr1, name: lux, value: 88557 }
+  - set-control: { part-id: dht1, name: temperature, value: 24.7 }
+  - set-control: { part-id: bmp1, name: temperature, value: 24.7 }
+  - set-control: { part-id: dht1, name: humidity, value: 34.6 }
+  - wait-serial: 'ETAT,17,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100205 }
+  - set-control: { part-id: ldr1, name: lux, value: 73692 }
+  - set-control: { part-id: dht1, name: temperature, value: 25 }
+  - set-control: { part-id: bmp1, name: temperature, value: 25 }
+  - set-control: { part-id: dht1, name: humidity, value: 37.8 }
+  - wait-serial: 'ETAT,18,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100133 }
+  - set-control: { part-id: ldr1, name: lux, value: 66410 }
+  - set-control: { part-id: dht1, name: temperature, value: 25.1 }
+  - set-control: { part-id: bmp1, name: temperature, value: 25.1 }
+  - set-control: { part-id: dht1, name: humidity, value: 39.2 }
+  - wait-serial: 'ETAT,19,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100053 }
+  - set-control: { part-id: ldr1, name: lux, value: 38743 }
+  - set-control: { part-id: dht1, name: temperature, value: 23.6 }
+  - set-control: { part-id: bmp1, name: temperature, value: 23.6 }
+  - set-control: { part-id: dht1, name: humidity, value: 38.7 }
+  - wait-serial: 'ETAT,20,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100068 }
+  - set-control: { part-id: ldr1, name: lux, value: 21703 }
+  - set-control: { part-id: dht1, name: temperature, value: 22.1 }
+  - set-control: { part-id: bmp1, name: temperature, value: 22.1 }
+  - set-control: { part-id: dht1, name: humidity, value: 48.2 }
+  - wait-serial: 'ETAT,21,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100131 }
+  - set-control: { part-id: ldr1, name: lux, value: 2252 }
+  - set-control: { part-id: dht1, name: temperature, value: 20.7 }
+  - set-control: { part-id: bmp1, name: temperature, value: 20.7 }
+  - set-control: { part-id: dht1, name: humidity, value: 51.8 }
+  - wait-serial: 'ETAT,22,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100226 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 19.9 }
+  - set-control: { part-id: bmp1, name: temperature, value: 19.9 }
+  - set-control: { part-id: dht1, name: humidity, value: 60.3 }
+  - wait-serial: 'ETAT,23,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100311 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 19.2 }
+  - set-control: { part-id: bmp1, name: temperature, value: 19.2 }
+  - set-control: { part-id: dht1, name: humidity, value: 61.2 }
+  - wait-serial: 'ETAT,24,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100374 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 18.2 }
+  - set-control: { part-id: bmp1, name: temperature, value: 18.2 }
+  - set-control: { part-id: dht1, name: humidity, value: 72.9 }
+  - wait-serial: 'ETAT,25,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 100451 }
+  - set-control: { part-id: ldr1, name: lux, value: 0 }
+  - set-control: { part-id: dht1, name: temperature, value: 18.6 }
+  - set-control: { part-id: bmp1, name: temperature, value: 18.6 }
+  - set-control: { part-id: dht1, name: humidity, value: 69.9 }
+  - wait-serial: 'ETAT,26,OK'

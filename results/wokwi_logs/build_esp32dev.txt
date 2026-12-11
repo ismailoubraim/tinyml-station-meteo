@@ -1,0 +1,14 @@
+PLATFORM: Espressif 32 (6.9.0) > Espressif ESP32 Dev Module
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+|-- tflite-micro @ 1.26.49
+|-- Adafruit BMP085 Library @ 1.2.4
+|-- DHT sensor library for ESPx @ 1.19.0
+|-- Adafruit SSD1306 @ 2.5.13
+|-- Adafruit GFX Library @ 2.0.0
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit Unified Sensor @ 1.1.15
+|-- Wire @ 2.0.0
+RAM:   [=         ]   8.6% (used 28280 bytes from 327680 bytes)
+Flash: [===       ]  28.0% (used 366833 bytes from 1310720 bytes)
+======================== [SUCCESS] Took 272.31 seconds ========================
+esp32dev       SUCCESS   00:04:32.308

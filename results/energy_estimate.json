@@ -1,0 +1,56 @@
+{
+  "type": "ESTIMATION à partir de fiches techniques — pas une mesure (Wokwi ne mesure pas le courant)",
+  "sources": {
+    "esp32": "Espressif, ESP32 Series Datasheet, tableau « Power Consumption by Power Modes » : modem-sleep 240 MHz 30–68 mA ; deep-sleep (minuterie RTC + mémoire RTC) 10 µA",
+    "bmp180": "Bosch, BMP180 Data sheet BST-BMP180-DS000 : 5 µA à 1 échantillon/s (mode standard), 650 µA crête pendant la conversion, 0,1 µA en veille, conversion standard 7,5 ms",
+    "dht22": "Aosong, AM2302/DHT22 : 1–1,5 mA en mesure, 40–50 µA en veille, période d'échantillonnage >= 2 s",
+    "ssd1306": "Module OLED SSD1306 0,96\" : ~10–20 mA selon la proportion de pixels allumés (valeur typique de modules)",
+    "devkit": "Carte ESP32 DevKit : régulateur AMS1117 (~5 mA de repos) + LED d'alimentation (~2 mA) + convertisseur USB",
+    "battery": "Hypothèse : batterie Li-ion 18650, 2 600 mAh nominaux, 80 % utilisables (vieillissement, coupure basse tension)"
+  },
+  "hypotheses": {
+    "esp32_active_ma": 50.0,
+    "esp32_deep_sleep_ma": 0.01,
+    "wake_boot_s": 0.15,
+    "fast_read_s": 0.01,
+    "bmp_conv_ma": 0.65,
+    "dht_power_up_s": 1.0,
+    "dht_read_s": 0.005,
+    "dht_measure_ma": 1.5,
+    "dht_standby_ma": 0.05,
+    "ldr_divider_ma": 0.2,
+    "oled_on_ma": 15.0,
+    "devkit_overhead_ma": 7.0,
+    "regulator_quiescent_ma": 0.002,
+    "inference_and_preproc_s": 0.003,
+    "fast_reads_per_h": 12,
+    "dht_reads_per_h": 3,
+    "battery_mah": 2600.0,
+    "battery_usable": 0.8
+  },
+  "A_firmware_actuel_toujours_actif": {
+    "courant_moyen_mA": 72.15,
+    "mAh_par_jour": 1731.6,
+    "autonomie_jours": 1.2,
+    "commentaire": "dominé par l'ESP32 actif, l'écran et la carte DevKit : inadapté à une alimentation sur batterie"
+  },
+  "B_deep_sleep_propose": {
+    "temps_actif_par_heure_s": 4.94,
+    "rapport_cyclique": 0.00137,
+    "charge_par_heure_mAs": {
+      "reveils": 96.0,
+      "bmp180": 0.058,
+      "ldr": 0.024,
+      "dht22": 155.3,
+      "inference_pretraitement": 0.15,
+      "sommeil": 43.5,
+      "total": 295.0
+    },
+    "courant_moyen_mA": 0.0819,
+    "mAh_par_jour": 1.97,
+    "autonomie_jours": 1058.0,
+    "commentaire": "dominé par les réveils et la stabilisation du DHT22 ; l'inférence (une par heure) est négligeable. L'autodécharge de la batterie (~2–3 %/mois) devient du même ordre et limite l'autonomie réelle."
+  },
+  "facteur_gain_B_sur_A": 880.0,
+  "part_inference_dans_B": 0.00051
+}

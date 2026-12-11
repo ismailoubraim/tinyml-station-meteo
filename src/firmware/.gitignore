@@ -1,0 +1,3 @@
+# Fichiers de compilation et dépendances téléchargées : ne pas livrer
+.pio/
+.vscode/

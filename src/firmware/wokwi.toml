@@ -1,0 +1,5 @@
+# Projet Wokwi (VS Code et wokwi-cli) — firmware compilé par : pio run -e esp32dev
+[wokwi]
+version = 1
+firmware = '.pio/build/esp32dev/firmware.bin'
+# elf omis : fichier volumineux, envoi lent (facultatif selon la doc Wokwi)

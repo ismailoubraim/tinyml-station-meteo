@@ -1,0 +1,25 @@
+# Environnements, caches, compilation
+.venv/
+.pio/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.cache*
+.vscode/
+.idea/
+
+# Jetons et secrets (ne jamais publier)
+*token*
+*.tok
+.env
+.wokwi*
+
+# Livrables et notes personnelles
+*.zip
+TRAVAIL_REALISE.md
+
+# Fichiers de départ fournis par l'enseignant (le README.md racine est celui du projet)
+/generate_data.py
+
+# Rapport du livrable (publié sous forme de README.md)
+rapport.md

@@ -1,0 +1,141 @@
+Wokwi CLI v0.29.1 (0aa185144b92)
+Connected to Wokwi Simulation API 1.0.0-20261208-g9a5b3e8a
+Starting simulation...
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+INIT,tflm_ok=1,init_us=6562,arena_size=4096,arena_used=1004,model_bytes=3448,hour_ms=6000,error=
+BENCH,invoke_us,warmup=10,runs=200,median=1195.88,p95=1197.30,min=1031.30,max=1214.37,cpu_mhz=240
+MEM,heap_total=367140,heap_free=339892,heap_min_free=334284,heap_max_alloc=110580,sketch_bytes=367376,sketch_free=0,arena_size=4096,arena_used=1004,model_bytes=3448,hour_buffer_bytes=168,accumulator_bytes=56,stack_free_bytes=6236
+CAPTEURS,bmp180=1
+LOGHDR,hour,t_ms,state,p_pa,t_c,rh_pct,lux,n_p,n_t,n_rh,n_lux,bad_p,bad_t,bad_rh,bad_lux,f_P_t,f_dP_1h,f_dP_3h,f_T_t,f_dT_3h,f_RH_t,f_dRH_3h,f_lux_t,f_lux_mean_3h,q_P_t,q_dP_1h,q_dP_3h,q_T_t,q_dT_3h,q_RH_t,q_dRH_3h,q_lux_t,q_lux_mean_3h,q_out,dp_pa,p_pred_pa,trend,domain_mask,acq_us,n_reads,pre_us,inf_us,total_us
+PRET
+[Bruit de mesure supplementaire] Expected text matched: "PRET"
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+LOG,0,7301,DEMARRAGE,101336.67,23.067,74.500,31139.1,12,3,3,12,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,221005,15,nan,nan,234.12
+ETAT,0,DEMARRAGE
+[Bruit de mesure supplementaire] Expected text matched: "ETAT,0,DEMARRAGE"
+[Bruit de mesure supplementaire] delay 500ms
+PREVISION,0,pas encore de prediction (historique incomplet)
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+LOG,1,13301,DEMARRAGE,101340.33,24.900,74.867,58580.2,12,3,3,12,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,221047,15,nan,nan,239.12
+ETAT,1,DEMARRAGE
+[Bruit de mesure supplementaire] Expected text matched: "ETAT,1,DEMARRAGE"
+[Bruit de mesure supplementaire] delay 500ms
+PREVISION,1,pas encore de prediction (historique incomplet)
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+LOG,2,19301,DEMARRAGE,101343.50,26.200,65.933,68345.7,12,3,3,12,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,220564,15,nan,nan,232.38
+ETAT,2,DEMARRAGE
+[Bruit de mesure supplementaire] Expected text matched: "ETAT,2,DEMARRAGE"
+[Bruit de mesure supplementaire] delay 500ms
+PREVISION,2,pas encore de prediction (historique incomplet)
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+LOG,3,25304,OK,101357.67,27.933,62.600,81005.6,12,3,3,12,0,0,0,0,101357.6667,14.1667,21.0000,27.9333,4.8667,62.6000,-11.9000,81005.5927,69310.4671,7,3,-1,17,45,1,-38,45,35,-73,-159.13,101198.53,BAISSE,0,220294,15,1406.97,1195.88,2918.63
+ETAT,3,OK
+[Bruit de mesure supplementaire] Expected text matched: "ETAT,3,OK"
+[Bruit de mesure supplementaire] delay 500ms
+PREVISION,3,P=1013.6 hPa,P+3h=1012.0 hPa,dP=-1.6 hPa,BAISSE
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+LOG,4,31304,OK,101326.00,26.700,62.400,87948.2,12,3,3,12,0,0,0,0,101326.0000,-31.6667,-14.3333,26.7000,1.8000,62.4000,-12.4667,87948.2234,79099.8248,4,-29,-11,10,12,1,-39,52,45,-66,-146.03,101179.97,BAISSE,0,220754,15,1420.18,1198.80,2923.30
+ETAT,4,OK
+[Bruit de mesure supplementaire] Expected text matched: "ETAT,4,OK"
+[Bruit de mesure supplementaire] delay 500ms
+PREVISION,4,P=1013.3 hPa,P+3h=1011.8 hPa,dP=-1.5 hPa,BAISSE
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+LOG,5,37304,OK,101276.42,28.200,54.633,96585.2,12,3,3,12,0,0,0,0,101276.4167,-49.5833,-67.0833,28.2000,2.0000,54.6333,-11.3000,96585.2213,88513.0125,0,-42,-27,19,14,-11,-36,60,55,-66,-146.03,101130.39,BAISSE,0,220569,15,1397.80,1196.12,2912.89
+ETAT,5,OK
+[Bruit de mesure supplementaire] Expected text matched: "ETAT,5,OK"
+[Bruit de mesure supplementaire] delay 500ms
+PREVISION,5,P=1012.8 hPa,P+3h=1011.3 hPa,dP=-1.5 hPa,BAISSE
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+LOG,6,43304,OK,101251.08,28.133,50.967,97553.1,12,3,3,12,0,0,0,0,101251.0833,-25.3333,-106.5833,28.1333,0.2000,50.9667,-11.6333,97553.1442,94028.8630,-2,-25,-39,18,-5,-17,-37,61,60,-23,-65.53,101185.56,STABLE,0,220595,15,1406.97,1196.00,2914.06
+ETAT,6,OK
+[Bruit de mesure supplementaire] Expected text matched: "ETAT,6,OK"
+[Bruit de mesure supplementaire] delay 500ms
+PREVISION,6,P=1012.5 hPa,P+3h=1011.9 hPa,dP=-0.7 hPa,STABLE
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+[Bruit de mesure supplementaire] delay 500ms
+LOG,7,49304,OK,101178.08,28.400,51.333,94753.9,12,3,3,12,0,0,0,0,101178.0833,-73.0000,-147.9167,28.4000,1.7000,51.3333,-11.0667,94753.8853,96297.4169,-8,-59,-51,20,11,-16,-36,59,63,-34,-86.12,101091.96,STABLE,0,220595,15,1402.09,1196.00,2913.44
+ETAT,7,OK
+[Bruit de mesure supplementaire] Expected text matched: "ETAT,7,OK"
+[Bruit de mesure supplementaire] Scenario completed successfully

@@ -1,0 +1,291 @@
+{
+  "scenarios": {
+    "10_test_48h_partie1": {
+      "hours": 27,
+      "hours_expected": 27,
+      "states_observed": {
+        "OK": 24,
+        "DEMARRAGE": 3
+      },
+      "states_match_expected": 27,
+      "predictions": 24,
+      "q_out_equal_python": 24,
+      "q_in_equal_python": 24,
+      "sensor_chain_max_abs_err": {
+        "p_pa": 6.0,
+        "t_c": 1.7763568394002505e-15,
+        "rh_pct": 1.4210854715202004e-14,
+        "lux": 1557.800000000003
+      },
+      "p_pred_vs_python_applied_max_abs_pa": 15.102904369996395,
+      "mae_rmse_esp32_pa": [
+        48.51500000000063,
+        56.085858433744136
+      ],
+      "mae_rmse_persistence_pa": [
+        98.44783333333301,
+        115.18239905869473
+      ],
+      "mae_rmse_python_applied_pa": [
+        46.23187315491547,
+        54.6448371149194
+      ]
+    },
+    "11_test_48h_partie2": {
+      "hours": 27,
+      "hours_expected": 27,
+      "states_observed": {
+        "OK": 24,
+        "DEMARRAGE": 3
+      },
+      "states_match_expected": 27,
+      "predictions": 24,
+      "q_out_equal_python": 24,
+      "q_in_equal_python": 24,
+      "sensor_chain_max_abs_err": {
+        "p_pa": 4.0,
+        "t_c": 3.552713678800501e-15,
+        "rh_pct": 1.4210854715202004e-14,
+        "lux": 1215.199999999997
+      },
+      "p_pred_vs_python_applied_max_abs_pa": 8.619232683224254,
+      "mae_rmse_esp32_pa": [
+        130.530916666666,
+        149.85580507274267
+      ],
+      "mae_rmse_persistence_pa": [
+        187.55216666666578,
+        215.8463528836348
+      ],
+      "mae_rmse_python_applied_pa": [
+        129.7718969751992,
+        148.971212913147
+      ]
+    },
+    "20_demarrage": {
+      "hours": 5,
+      "hours_expected": 5,
+      "states_observed": {
+        "DEMARRAGE": 3,
+        "OK": 2
+      },
+      "states_match_expected": 5,
+      "predictions": 2,
+      "q_out_equal_python": 2,
+      "q_in_equal_python": 2,
+      "sensor_chain_max_abs_err": {
+        "p_pa": 4.0,
+        "t_c": 3.552713678800501e-15,
+        "rh_pct": 7.105427357601002e-15,
+        "lux": 1299.0
+      },
+      "p_pred_vs_python_applied_max_abs_pa": 2.7396167143742787,
+      "mae_rmse_esp32_pa": [
+        9.605000000003201,
+        13.030120874345972
+      ],
+      "mae_rmse_persistence_pa": [
+        146.7149999999965,
+        146.77297724717235
+      ],
+      "mae_rmse_python_applied_pa": [
+        8.369230120479187,
+        11.106342798172417
+      ]
+    },
+    "21_bruit": {
+      "hours": 8,
+      "hours_expected": 8,
+      "states_observed": {
+        "OK": 5,
+        "DEMARRAGE": 3
+      },
+      "states_match_expected": 8,
+      "predictions": 5,
+      "q_out_equal_python": 5,
+      "q_in_equal_python": 5,
+      "sensor_chain_max_abs_err": {
+        "p_pa": 3.836666666669771,
+        "t_c": 0.0003333333333372934,
+        "rh_pct": 0.00033333333334439885,
+        "lux": 302.4499999999971
+      },
+      "p_pred_vs_python_applied_max_abs_pa": 5.7087707304162905,
+      "mae_rmse_esp32_pa": [
+        28.31919999999809,
+        35.910601598967496
+      ],
+      "mae_rmse_persistence_pa": [
+        120.26879999999656,
+        123.98455611566732
+      ],
+      "mae_rmse_python_applied_pa": [
+        27.17659645632084,
+        35.32748353070082
+      ]
+    },
+    "22_valeur_limite": {
+      "hours": 16,
+      "hours_expected": 16,
+      "states_observed": {
+        "HORS_DOMAINE": 5,
+        "OK": 4,
+        "INVALIDE": 4,
+        "DEMARRAGE": 3
+      },
+      "states_match_expected": 16,
+      "predictions": 9,
+      "q_out_equal_python": 9,
+      "q_in_equal_python": 9,
+      "sensor_chain_max_abs_err": {
+        "p_pa": 5.0,
+        "t_c": 3.552713678800501e-15,
+        "rh_pct": 1.4210854715202004e-14,
+        "lux": 1726.5
+      },
+      "p_pred_vs_python_applied_max_abs_pa": 6.870789309745305
+    },
+    "23_defaut_dht22": {
+      "hours": 12,
+      "hours_expected": 12,
+      "states_observed": {
+        "OK": 5,
+        "INVALIDE": 4,
+        "DEMARRAGE": 3
+      },
+      "states_match_expected": 12,
+      "predictions": 5,
+      "q_out_equal_python": 5,
+      "q_in_equal_python": 5,
+      "sensor_chain_max_abs_err": {
+        "p_pa": 4.0,
+        "t_c": 3.552713678800501e-15,
+        "rh_pct": 1.4210854715202004e-14,
+        "lux": 1365.5
+      },
+      "p_pred_vs_python_applied_max_abs_pa": 7.7447775577165885,
+      "mae_rmse_esp32_pa": [
+        12.596999999997205,
+        15.248991606005168
+      ],
+      "mae_rmse_persistence_pa": [
+        83.92700000000187,
+        98.82236004569155
+      ],
+      "mae_rmse_python_applied_pa": [
+        13.570274608937325,
+        17.359558498556293
+      ]
+    },
+    "24_transition_rapide": {
+      "hours": 10,
+      "hours_expected": 10,
+      "states_observed": {
+        "OK": 7,
+        "DEMARRAGE": 3
+      },
+      "states_match_expected": 10,
+      "predictions": 7,
+      "q_out_equal_python": 7,
+      "q_in_equal_python": 7,
+      "sensor_chain_max_abs_err": {
+        "p_pa": 3.0,
+        "t_c": 3.552713678800501e-15,
+        "rh_pct": 1.4210854715202004e-14,
+        "lux": 347.8000000000029
+      },
+      "p_pred_vs_python_applied_max_abs_pa": 1.004591413147864
+    }
+  },
+  "init": {
+    "tflm_ok": "1",
+    "init_us": "6562",
+    "arena_size": "4096",
+    "arena_used": "1004",
+    "model_bytes": "3448",
+    "hour_ms": "6000",
+    "error": ""
+  },
+  "bench": {
+    "warmup": "10",
+    "runs": "200",
+    "median": "1195.88",
+    "p95": "1197.30",
+    "min": "1031.30",
+    "max": "1214.37",
+    "cpu_mhz": "240"
+  },
+  "mem_runtime": {
+    "heap_total": "367140",
+    "heap_free": "339892",
+    "heap_min_free": "334284",
+    "heap_max_alloc": "110580",
+    "sketch_bytes": "367376",
+    "sketch_free": "0",
+    "arena_size": "4096",
+    "arena_used": "1004",
+    "model_bytes": "3448",
+    "hour_buffer_bytes": "168",
+    "accumulator_bytes": "56",
+    "stack_free_bytes": "6236"
+  },
+  "test_48h": {
+    "n_predictions": 48,
+    "period": [
+      "2025-03-02 00:00:00+00:00",
+      "2025-03-03 23:00:00+00:00"
+    ],
+    "mae_rmse_esp32_pa": [
+      89.5229583333333,
+      113.14235685685938
+    ],
+    "mae_rmse_persistence_pa": [
+      142.9999999999994,
+      172.99802470849633
+    ],
+    "mae_rmse_python_applied_pa": [
+      88.00188506505735,
+      112.2017836313894
+    ],
+    "q_out_equal_python": "48/48"
+  },
+  "timing": [
+    {
+      "step": "acq_us",
+      "label": "Acquisition (somme sur l'heure)",
+      "n": 105,
+      "median_us": 220883.0,
+      "p95_us": 221441.8,
+      "min_us": 220168.0,
+      "max_us": 221793.0
+    },
+    {
+      "step": "pre_us",
+      "label": "Prétraitement",
+      "n": 76,
+      "median_us": 1401.715,
+      "p95_us": 1425.465,
+      "min_us": 1361.59,
+      "max_us": 1431.75
+    },
+    {
+      "step": "inf_us",
+      "label": "Inférence",
+      "n": 76,
+      "median_us": 1196.5,
+      "p95_us": 1198.405,
+      "min_us": 1193.83,
+      "max_us": 1199.34
+    },
+    {
+      "step": "total_us",
+      "label": "Fin d'heure totale",
+      "n": 105,
+      "median_us": 2909.19,
+      "p95_us": 2936.968,
+      "min_us": 154.88,
+      "max_us": 2937.62
+    }
+  ],
+  "acquisition_per_read_us_median": 14725.533333333333
+}

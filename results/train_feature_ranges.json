@@ -1,0 +1,43 @@
+{
+  "description": "Plages des caractéristiques sur TRAIN (2022-2023) ; au-delà : prédiction marquée « hors domaine »",
+  "source": "data/processed/measurements.csv (TRAIN uniquement), mêmes formules que src/station_meteo.ipynb",
+  "n_samples": 17514,
+  "ranges": {
+    "P_t": {
+      "min": 99683.0,
+      "max": 102687.0
+    },
+    "dP_1h": {
+      "min": -205.0,
+      "max": 196.0
+    },
+    "dP_3h": {
+      "min": -493.0,
+      "max": 415.0
+    },
+    "T_t": {
+      "min": 8.4,
+      "max": 51.3
+    },
+    "dT_3h": {
+      "min": -10.700000000000003,
+      "max": 13.299999999999997
+    },
+    "RH_t": {
+      "min": 2.3,
+      "max": 100.0
+    },
+    "dRH_3h": {
+      "min": -51.7,
+      "max": 40.699999999999996
+    },
+    "lux_t": {
+      "min": 0.0,
+      "max": 100000.0
+    },
+    "lux_mean_3h": {
+      "min": 0.0,
+      "max": 100000.0
+    }
+  }
+}

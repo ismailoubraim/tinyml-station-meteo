@@ -1,0 +1,79 @@
+{
+  "source": "Open-Meteo Historical Weather API",
+  "url": "https://archive-api.open-meteo.com/v1/archive",
+  "params": {
+    "latitude": 30.4202,
+    "longitude": -9.5982,
+    "start_date": "2022-01-01",
+    "end_date": "2025-12-31",
+    "hourly": [
+      "temperature_2m",
+      "relative_humidity_2m",
+      "surface_pressure",
+      "shortwave_radiation"
+    ],
+    "models": "era5",
+    "timezone": "GMT"
+  },
+  "response": {
+    "latitude_grid": 30.5,
+    "longitude_grid": -9.5,
+    "elevation_m": 35.0,
+    "utc_offset_s": 0
+  },
+  "downloaded_at_utc": "2026-12-10T19:25:54+00:00",
+  "licence": "Données Open-Meteo — CC BY 4.0 (à vérifier sur la page Licence) ; attribution ERA5 / Copernicus à citer",
+  "units": {
+    "date": "UTC, début de l'heure",
+    "temperature_2m": "°C",
+    "relative_humidity_2m": "%",
+    "surface_pressure": "hPa (à convertir en Pa : x100)",
+    "shortwave_radiation": "W/m², moyenne sur l'heure précédente (à convertir en lux : hypothèse documentée)"
+  },
+  "notes": [
+    "Réanalyse ERA5 (grille ~25 km) : pas une mesure de station, pas de bruit capteur.",
+    "Altitude = altitude de la maille du modèle, pas celle de la station.",
+    "Aucune conversion ni nettoyage dans ce fichier : données brutes."
+  ],
+  "quality_checks": {
+    "n_rows": 35064,
+    "n_rows_expected": 35064,
+    "n_duplicated_dates": 0,
+    "n_missing_hours": 0,
+    "nan_per_column": {
+      "temperature_2m": 0,
+      "relative_humidity_2m": 0,
+      "surface_pressure": 0,
+      "shortwave_radiation": 0
+    },
+    "out_of_range_per_column": {
+      "temperature_2m": 2,
+      "relative_humidity_2m": 0,
+      "surface_pressure": 0,
+      "shortwave_radiation": 0
+    },
+    "stats": {
+      "temperature_2m": {
+        "min": 8.39050006866455,
+        "max": 50.740501403808594,
+        "mean": 23.29476547241211
+      },
+      "relative_humidity_2m": {
+        "min": 4.524256706237793,
+        "max": 100.0,
+        "mean": 60.174686431884766
+      },
+      "surface_pressure": {
+        "min": 996.94091796875,
+        "max": 1028.223388671875,
+        "mean": 1011.947998046875
+      },
+      "shortwave_radiation": {
+        "min": 0.0,
+        "max": 1045.0,
+        "mean": 243.12075805664062
+      }
+    },
+    "share_radiation_zero": 0.46412274697695644
+  }
+}

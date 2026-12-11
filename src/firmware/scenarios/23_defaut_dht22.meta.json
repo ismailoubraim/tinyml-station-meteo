@@ -1,0 +1,316 @@
+{
+ "name": "23_defaut_dht22",
+ "title": "DHT22 en defaut (lecture invalide)",
+ "notes": "Heure 3 : 1 lecture DHT22 invalide sur 3 ; heure 5 : toutes invalides (70 °C) -> INVALIDE heures 5-8",
+ "hour_ms": 6000,
+ "n_hours": 12,
+ "truth_valid": true,
+ "sim_time_s": 77.0,
+ "screenshots": {
+  "6": "oled_capteur_defaut.png"
+ },
+ "hours": [
+  {
+   "k": 0,
+   "date": "2025-06-12T00:00:00Z",
+   "P": [
+    101031
+   ],
+   "T": [
+    22.1
+   ],
+   "RH": [
+    89.9
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100908.97,
+   "expected_means": {
+    "p_pa": 101031.0,
+    "t_c": 22.100000000000005,
+    "rh_pct": 89.90000000000002,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "DEMARRAGE"
+  },
+  {
+   "k": 1,
+   "date": "2025-06-12T01:00:00Z",
+   "P": [
+    100965
+   ],
+   "T": [
+    22.3
+   ],
+   "RH": [
+    91.7
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100918.45,
+   "expected_means": {
+    "p_pa": 100965.0,
+    "t_c": 22.3,
+    "rh_pct": 91.7,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "DEMARRAGE"
+  },
+  {
+   "k": 2,
+   "date": "2025-06-12T02:00:00Z",
+   "P": [
+    100960
+   ],
+   "T": [
+    21.3
+   ],
+   "RH": [
+    84.6
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100898.12,
+   "expected_means": {
+    "p_pa": 100960.0,
+    "t_c": 21.3,
+    "rh_pct": 84.6,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "DEMARRAGE"
+  },
+  {
+   "k": 3,
+   "date": "2025-06-12T03:00:00Z",
+   "P": [
+    100912
+   ],
+   "T": [
+    70.0,
+    21.5,
+    21.5
+   ],
+   "RH": [
+    86.3
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100917.755,
+   "expected_means": {
+    "p_pa": 100912.0,
+    "t_c": 21.5,
+    "rh_pct": 86.3,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 4,
+   "date": "2025-06-12T04:00:00Z",
+   "P": [
+    100900
+   ],
+   "T": [
+    20.9
+   ],
+   "RH": [
+    85.4
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100979.33,
+   "expected_means": {
+    "p_pa": 100900.0,
+    "t_c": 20.9,
+    "rh_pct": 85.40000000000002,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 5,
+   "date": "2025-06-12T05:00:00Z",
+   "P": [
+    100910
+   ],
+   "T": [
+    70.0
+   ],
+   "RH": [
+    85.1
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100990.735,
+   "expected_means": {
+    "p_pa": 100910.0,
+    "t_c": null,
+    "rh_pct": 85.1,
+    "lux": 0.0,
+    "valid": false
+   },
+   "expected_state": "INVALIDE"
+  },
+  {
+   "k": 6,
+   "date": "2025-06-12T06:00:00Z",
+   "P": [
+    100928
+   ],
+   "T": [
+    19.5
+   ],
+   "RH": [
+    89.5
+   ],
+   "L": [
+    466
+   ],
+   "P_true_future": 101021.94,
+   "expected_means": {
+    "p_pa": 100928.0,
+    "t_c": 19.5,
+    "rh_pct": 89.5,
+    "lux": 466.0,
+    "valid": true
+   },
+   "expected_state": "INVALIDE"
+  },
+  {
+   "k": 7,
+   "date": "2025-06-12T07:00:00Z",
+   "P": [
+    100955
+   ],
+   "T": [
+    21.0
+   ],
+   "RH": [
+    83.1
+   ],
+   "L": [
+    8879
+   ],
+   "P_true_future": 101014.65,
+   "expected_means": {
+    "p_pa": 100955.0,
+    "t_c": 21.0,
+    "rh_pct": 83.1,
+    "lux": 8879.0,
+    "valid": true
+   },
+   "expected_state": "INVALIDE"
+  },
+  {
+   "k": 8,
+   "date": "2025-06-12T08:00:00Z",
+   "P": [
+    100975
+   ],
+   "T": [
+    22.0
+   ],
+   "RH": [
+    73.6
+   ],
+   "L": [
+    25879
+   ],
+   "P_true_future": 101026.416,
+   "expected_means": {
+    "p_pa": 100975.0,
+    "t_c": 22.0,
+    "rh_pct": 73.6,
+    "lux": 25879.0,
+    "valid": true
+   },
+   "expected_state": "INVALIDE"
+  },
+  {
+   "k": 9,
+   "date": "2025-06-12T09:00:00Z",
+   "P": [
+    101010
+   ],
+   "T": [
+    22.7
+   ],
+   "RH": [
+    67.9
+   ],
+   "L": [
+    47372
+   ],
+   "P_true_future": 100958.55,
+   "expected_means": {
+    "p_pa": 101010.0,
+    "t_c": 22.7,
+    "rh_pct": 67.9,
+    "lux": 47372.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 10,
+   "date": "2025-06-12T10:00:00Z",
+   "P": [
+    101024
+   ],
+   "T": [
+    25.1
+   ],
+   "RH": [
+    66.7
+   ],
+   "L": [
+    75729
+   ],
+   "P_true_future": 100910.62,
+   "expected_means": {
+    "p_pa": 101024.0,
+    "t_c": 25.100000000000005,
+    "rh_pct": 66.7,
+    "lux": 75729.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 11,
+   "date": "2025-06-12T11:00:00Z",
+   "P": [
+    101017
+   ],
+   "T": [
+    26.6
+   ],
+   "RH": [
+    60.8
+   ],
+   "L": [
+    95143
+   ],
+   "P_true_future": 100852.28,
+   "expected_means": {
+    "p_pa": 101017.0,
+    "t_c": 26.600000000000005,
+    "rh_pct": 60.79999999999999,
+    "lux": 95143.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  }
+ ]
+}

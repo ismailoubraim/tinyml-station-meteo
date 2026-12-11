@@ -1,0 +1,26 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+INIT,tflm_ok=1,init_us=6559,arena_size=4096,arena_used=1004,model_bytes=3448,hour_ms=6000,error=
+BENCH,invoke_us,warmup=10,runs=200,median=1195.88,p95=1198.72,min=1046.65,max=1214.28,cpu_mhz=240
+MEM,heap_total=367140,heap_free=339892,heap_min_free=334284,heap_max_alloc=110580,sketch_bytes=367376,sketch_free=0,arena_size=4096,arena_used=1004,model_bytes=3448,hour_buffer_bytes=168,accumulator_bytes=56,stack_free_bytes=6236
+CAPTEURS,bmp180=1
+LOGHDR,hour,t_ms,state,p_pa,t_c,rh_pct,lux,n_p,n_t,n_rh,n_lux,bad_p,bad_t,bad_rh,bad_lux,f_P_t,f_dP_1h,f_dP_3h,f_T_t,f_dT_3h,f_RH_t,f_dRH_3h,f_lux_t,f_lux_mean_3h,q_P_t,q_dP_1h,q_dP_3h,q_T_t,q_dT_3h,q_RH_t,q_dRH_3h,q_lux_t,q_lux_mean_3h,q_out,dp_pa,p_pred_pa,trend,domain_mask,acq_us,n_reads,pre_us,inf_us,total_us
+PRETLOG,0,7300,DEMARRAGE,101341.00,23.100,73.700,30608.5,12,3,3,12,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,221259,15,nan,nan,222.12
+ETAT,0,DEMARRAGEPREVISION,0,pas encore de prediction (historique incomplet)
+LOG,1,13300,DEMARRAGE,101331.00,25.100,73.800,57945.3,12,3,3,12,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,221782,15,nan,nan,219.88
+ETAT,1,DEMARRAGEPREVISION,1,pas encore de prediction (historique incomplet)
+LOG,2,19300,DEMARRAGE,101346.00,26.400,65.300,68166.0,12,3,3,12,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,220606,15,nan,nan,217.00
+ETAT,2,DEMARRAGEPREVISION,2,pas encore de prediction (historique incomplet)
+LOG,3,25303,OK,101371.00,28.000,61.700,85138.0,12,3,3,12,0,0,0,0,101371.0000,25.0000,30.0000,28.0000,4.9000,61.7000,-12.0000,85138.0404,70416.4292,8,11,2,17,45,-1,-38,49,36,-74,-161.00,101210.00,BAISSE,0,220607,15,1401.97,1196.88,2936.35
+ETAT,3,OKPREVISION,3,P=1013.7 hPa,P+3h=1012.1 hPa,dP=-1.6 hPa,BAISSE
+LOG,4,31303,OK,101329.00,27.000,61.700,88665.4,12,3,3,12,0,0,0,0,101329.0000,-42.0000,-2.0000,27.0000,1.9000,61.7000,-12.1000,88665.4202,80656.4757,4,-37,-8,12,13,-1,-38,53,47,-69,-151.64,101177.36,BAISSE,0,221201,15,1417.97,1197.05,2937.50
+ETAT,4,OK

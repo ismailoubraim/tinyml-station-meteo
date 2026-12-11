@@ -1,0 +1,94 @@
+{
+  "description": "Prétraitement des entrées du modèle station météo (projet TinyML n°39)",
+  "feature_set": "complet",
+  "feature_order": [
+    "P_t",
+    "dP_1h",
+    "dP_3h",
+    "T_t",
+    "dT_3h",
+    "RH_t",
+    "dRH_3h",
+    "lux_t",
+    "lux_mean_3h"
+  ],
+  "feature_units": {
+    "P_t": "Pa",
+    "dP_1h": "Pa",
+    "dP_3h": "Pa",
+    "T_t": "°C",
+    "dT_3h": "°C",
+    "RH_t": "%",
+    "dRH_3h": "%",
+    "lux_t": "lux",
+    "lux_mean_3h": "lux"
+  },
+  "feature_definitions": {
+    "P_t": "pression mesurée à t (Pa)",
+    "dP_1h": "P_t - P_(t-1h)",
+    "dP_3h": "P_t - P_(t-3h)",
+    "T_t": "température à t",
+    "dT_3h": "T_t - T_(t-3h)",
+    "RH_t": "humidité à t",
+    "dRH_3h": "RH_t - RH_(t-3h)",
+    "lux_t": "moyenne de la LDR sur l'heure écoulée",
+    "lux_mean_3h": "moyenne de lux_t, lux_(t-1h), lux_(t-2h)"
+  },
+  "feature_mean": {
+    "P_t": 101193.6430284344,
+    "dP_1h": -0.023638232271325797,
+    "dP_3h": -0.08084960602946215,
+    "T_t": 23.649257736667806,
+    "dT_3h": 0.000468196871074565,
+    "RH_t": 57.48416695215257,
+    "dRH_3h": -0.001701495946100247,
+    "lux_t": 28427.16364051616,
+    "lux_mean_3h": 28427.163640516155
+  },
+  "feature_std": {
+    "P_t": 437.1565172942845,
+    "dP_1h": 50.887486368602325,
+    "dP_3h": 120.85865796850105,
+    "T_t": 6.411009996926257,
+    "dT_3h": 3.3907483852912197,
+    "RH_t": 23.636517063163758,
+    "dRH_3h": 13.873314909593866,
+    "lux_t": 36474.326818691625,
+    "lux_mean_3h": 35145.798422164335
+  },
+  "normalization": "x_norm = (x - mean) / std ; statistiques calculées sur TRAIN uniquement",
+  "target": {
+    "name": "dP_target",
+    "definition": "P_true(t+3h) - P_meas(t)",
+    "unit": "Pa",
+    "mean": -0.002718225419571417,
+    "std": 120.23567806502645,
+    "denormalization": "dP = y_norm * std + mean",
+    "prediction": "P_hat(t+3h) = P_t + dP"
+  },
+  "horizon_min": 180,
+  "step_min": 60,
+  "history_min": 180,
+  "buffer_hours": 4,
+  "model": {
+    "file": "model_int8.h / model_int8.tflite",
+    "selected_config": "u16_l2_lr0.001",
+    "params": 449
+  },
+  "input_quantization": {
+    "dtype": "int8",
+    "scale": 0.027728362008929253,
+    "zero_point": -7,
+    "rule": "q = clip(round(x_norm / scale) + zero_point, -128, 127)"
+  },
+  "output_quantization": {
+    "dtype": "int8",
+    "scale": 0.015570378862321377,
+    "zero_point": 12,
+    "rule": "y_norm = (q - zero_point) * scale ; dP = y_norm * target.std + target.mean"
+  },
+  "K_LUX": 120.0,
+  "LUX_MAX": 100000.0,
+  "lux_measurement": "moyenne de la LDR sur l'heure écoulée (définition Open-Meteo shortwave_radiation)",
+  "seed": 42
+}

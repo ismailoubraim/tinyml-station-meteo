@@ -1,0 +1,5 @@
+step,label,n,median_us,p95_us,min_us,max_us,time_base
+acq_us,Acquisition (somme sur l'heure),105,220883.00,221441.80,220168.00,221793.00,"simulateur Wokwi (horloge ESP32 simulée, 240 MHz) — pas une mesure sur carte"
+pre_us,Prétraitement,76,1401.71,1425.46,1361.59,1431.75,"simulateur Wokwi (horloge ESP32 simulée, 240 MHz) — pas une mesure sur carte"
+inf_us,Inférence,76,1196.50,1198.40,1193.83,1199.34,"simulateur Wokwi (horloge ESP32 simulée, 240 MHz) — pas une mesure sur carte"
+total_us,Fin d'heure totale,105,2909.19,2936.97,154.88,2937.62,"simulateur Wokwi (horloge ESP32 simulée, 240 MHz) — pas une mesure sur carte"

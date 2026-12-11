@@ -1,0 +1,6 @@
+method,set,mae_pa,rmse_pa
+persistance,VAL,101.389,121.725
+tendance_3h,VAL,142.063,167.884
+regression_lineaire,VAL,65.175,81.686
+maree_heure,VAL,46.312,58.722
+maree_heure_mois,VAL,42.008,53.736

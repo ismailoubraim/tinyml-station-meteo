@@ -1,0 +1,11 @@
+{
+  "result": "TEST_VECTORS,RESULT,PASS,10/10",
+  "tolerances": {
+    "features_abs": 0.001,
+    "input_int8": "identique",
+    "output_int8": "identique (±1 toléré)",
+    "p_pred_pa": 2.0
+  },
+  "n_pass": 10,
+  "n": 10
+}

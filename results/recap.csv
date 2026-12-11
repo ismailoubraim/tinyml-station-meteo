@@ -1,0 +1,19 @@
+Type,Élément,Valeur
+Choix,Séparation,"Années : TRAIN 2022–23, VAL 2024, TEST 2025 ; marges de 3 h"
+Choix,Jeu de caractéristiques,"complet : P_t, dP_1h, dP_3h, T_t, dT_3h, RH_t, dRH_3h, lux_t, lux_mean_3h"
+Choix,Cible,"ΔP = P_true(t+3h) − P_meas(t), normalisée sur TRAIN"
+Choix,Modèle retenu,u16_l2_lr0.001 (449 paramètres)
+Mesuré (TEST),MAE / RMSE persistance,102.4 / 123.2 Pa
+Mesuré (TEST),MAE / RMSE tendance 3 h,143.6 / 170.0 Pa
+Mesuré (TEST),MAE / RMSE persistance + marée (heure),47.8 / 61.1 Pa
+Mesuré (TEST),MAE / RMSE persistance + marée (heure × mois),43.6 / 55.9 Pa
+Mesuré (TEST),MAE / RMSE régression linéaire,66.9 / 83.6 Pa
+Mesuré (TEST),MAE / RMSE TFLite float32,54.1 / 69.3 Pa
+Mesuré (TEST),MAE / RMSE TFLite INT8,54.3 / 69.4 Pa
+Mesuré (TEST),Détection baisses ≥ 1 hPa/3 h (INT8),"rappel 60%, précision 78%"
+Mesuré,Taille model_int8.tflite,3448 octets (objectif < 10 Ko : atteint)
+Mesuré (PC),Inférence INT8 médiane / p95,18.4 / 58.8 µs (non transposable à l'ESP32)
+Objectif,INT8 bat la persistance (MAE TEST),atteint
+Mesuré (TEST),Gain INT8 sur la meilleure marée,"-24.4% de MAE (maree_heure_mois, choisie sur VAL)"
+Estimation,Buffer de caractéristiques,16 valeurs float32 = 64 octets
+À mesurer sur carte,Arène TFLM,"objectif < 10 Ko, à confirmer"

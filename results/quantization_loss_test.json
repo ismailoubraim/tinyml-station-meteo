@@ -1,0 +1,12 @@
+{
+  "test_mae_float32_pa": 54.10790549091354,
+  "test_mae_int8_pa": 54.25475553252184,
+  "quantization_mae_increase_pa": 0.14685004160830317,
+  "quantization_mae_increase_rel": 0.002714021921121379,
+  "int8_vs_float32_mean_abs_pa": 3.1736999135515047,
+  "int8_vs_float32_max_abs_pa": 36.47186261563911,
+  "size_reduction_rel": 0.034714445688689755,
+  "int8_gain_vs_persistence_rel": 0.4701399685495239,
+  "objective_beats_persistence": true,
+  "objective_model_under_10kB": true
+}

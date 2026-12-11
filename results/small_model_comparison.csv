@@ -1,0 +1,3 @@
+model,val_mae_pa,val_rmse_pa,params,weights_float32_bytes,weights_int8_bytes_approx,largest_activation_pair_bytes_int8
+retenu (u16_l2_lr0.001),52.934,68.682,449,1796,548,32
+petit (u4_l1),57.064,72.543,45,180,60,13

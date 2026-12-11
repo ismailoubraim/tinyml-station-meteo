@@ -1,0 +1,23 @@
+{
+  "source": "sortie de compilation PlatformIO (statique) + ligne MEM du firmware dans Wokwi (exécution)",
+  "flash_firmware_bytes": 366833,
+  "flash_partition_app_bytes": 1310720,
+  "flash_chip_bytes": 4194304,
+  "model_int8_bytes_in_flash": 3448,
+  "ram_static_bytes": 28280,
+  "ram_static_available_bytes": 327680,
+  "ram_static_includes": "données globales (DRAM) dont l'arène TFLM (4 096 o) et l'accumulateur horaire : ne pas les ajouter une 2e fois",
+  "rtc_memory_note": "le buffer 4 h (RTC_DATA_ATTR) est en mémoire RTC lente (8 Ko), hors RAM statique DRAM",
+  "tflm_arena_requested_bytes": 4096,
+  "tflm_arena_used_bytes": 1004,
+  "hour_buffer_bytes_rtc": 168,
+  "hour_accumulator_bytes": 56,
+  "heap_total_bytes_runtime": 367140,
+  "heap_free_bytes_runtime": 339892,
+  "heap_min_free_bytes_runtime": 334284,
+  "loop_stack_free_bytes": 6236,
+  "objectives": {
+    "model_lt_10kB": true,
+    "arena_lt_10kB": true
+  }
+}

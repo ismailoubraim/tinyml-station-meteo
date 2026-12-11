@@ -1,0 +1,16 @@
+{
+  "pressure_out_of_BMP180_range_300_1100hPa": 0,
+  "humidity_outside_0_100": 0,
+  "temperature_outside_DHT22_-40_80": 0,
+  "lux_negative": 0,
+  "lux_saturated_share": 0.045231576545744924,
+  "duplicated_dates": 0,
+  "night_lux_mean": 0.0,
+  "night_lux_share_zero": 1.0,
+  "noise_pressure_std_pa": 12.042066979250745,
+  "n_samples_per_set": {
+    "TRAIN": 17514,
+    "VAL": 8778,
+    "TEST": 8754
+  }
+}

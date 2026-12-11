@@ -1,0 +1,689 @@
+{
+ "name": "10_test_48h_partie1",
+ "title": "TEST 2025-03-02 (24 h + 3 h de demarrage)",
+ "notes": "Données TEST 2025-03-01 21:00 -> 2025-03-02 23:00 ; prédictions du 2025-03-02",
+ "hour_ms": 6000,
+ "n_hours": 27,
+ "truth_valid": true,
+ "sim_time_s": 167.0,
+ "screenshots": {
+  "13": "oled_prediction_normale.png"
+ },
+ "hours": [
+  {
+   "k": 0,
+   "date": "2025-03-01T21:00:00Z",
+   "P": [
+    100845
+   ],
+   "T": [
+    16.7
+   ],
+   "RH": [
+    87.9
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100890.41,
+   "expected_means": {
+    "p_pa": 100845.0,
+    "t_c": 16.7,
+    "rh_pct": 87.90000000000002,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "DEMARRAGE"
+  },
+  {
+   "k": 1,
+   "date": "2025-03-01T22:00:00Z",
+   "P": [
+    100860
+   ],
+   "T": [
+    16.7
+   ],
+   "RH": [
+    92.8
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100849.786,
+   "expected_means": {
+    "p_pa": 100860.0,
+    "t_c": 16.7,
+    "rh_pct": 92.8,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "DEMARRAGE"
+  },
+  {
+   "k": 2,
+   "date": "2025-03-01T23:00:00Z",
+   "P": [
+    100918
+   ],
+   "T": [
+    16.2
+   ],
+   "RH": [
+    96.9
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100809.95,
+   "expected_means": {
+    "p_pa": 100918.0,
+    "t_c": 16.2,
+    "rh_pct": 96.90000000000002,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "DEMARRAGE"
+  },
+  {
+   "k": 3,
+   "date": "2025-03-02T00:00:00Z",
+   "P": [
+    100889
+   ],
+   "T": [
+    15.4
+   ],
+   "RH": [
+    96.4
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100769.74,
+   "expected_means": {
+    "p_pa": 100889.0,
+    "t_c": 15.4,
+    "rh_pct": 96.40000000000002,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 4,
+   "date": "2025-03-02T01:00:00Z",
+   "P": [
+    100842
+   ],
+   "T": [
+    15.3
+   ],
+   "RH": [
+    96.6
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100780.194,
+   "expected_means": {
+    "p_pa": 100842.0,
+    "t_c": 15.300000000000002,
+    "rh_pct": 96.59999999999998,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 5,
+   "date": "2025-03-02T02:00:00Z",
+   "P": [
+    100815
+   ],
+   "T": [
+    13.9
+   ],
+   "RH": [
+    95.0
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100779.346,
+   "expected_means": {
+    "p_pa": 100815.0,
+    "t_c": 13.9,
+    "rh_pct": 95.0,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 6,
+   "date": "2025-03-02T03:00:00Z",
+   "P": [
+    100762
+   ],
+   "T": [
+    14.4
+   ],
+   "RH": [
+    98.4
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100769.293,
+   "expected_means": {
+    "p_pa": 100762.0,
+    "t_c": 14.4,
+    "rh_pct": 98.40000000000002,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 7,
+   "date": "2025-03-02T04:00:00Z",
+   "P": [
+    100791
+   ],
+   "T": [
+    15.1
+   ],
+   "RH": [
+    99.5
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100769.18,
+   "expected_means": {
+    "p_pa": 100791.0,
+    "t_c": 15.1,
+    "rh_pct": 99.5,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 8,
+   "date": "2025-03-02T05:00:00Z",
+   "P": [
+    100784
+   ],
+   "T": [
+    14.3
+   ],
+   "RH": [
+    100.0
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100799.554,
+   "expected_means": {
+    "p_pa": 100784.0,
+    "t_c": 14.300000000000002,
+    "rh_pct": 100.0,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 9,
+   "date": "2025-03-02T06:00:00Z",
+   "P": [
+    100801
+   ],
+   "T": [
+    13.4
+   ],
+   "RH": [
+    100.0
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100900.024,
+   "expected_means": {
+    "p_pa": 100801.0,
+    "t_c": 13.4,
+    "rh_pct": 100.0,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 10,
+   "date": "2025-03-02T07:00:00Z",
+   "P": [
+    100787
+   ],
+   "T": [
+    13.2
+   ],
+   "RH": [
+    99.2
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100873.083,
+   "expected_means": {
+    "p_pa": 100787.0,
+    "t_c": 13.199999999999998,
+    "rh_pct": 99.2,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 11,
+   "date": "2025-03-02T08:00:00Z",
+   "P": [
+    100787
+   ],
+   "T": [
+    14.8
+   ],
+   "RH": [
+    99.9
+   ],
+   "L": [
+    5173
+   ],
+   "P_true_future": 100875.11,
+   "expected_means": {
+    "p_pa": 100787.0,
+    "t_c": 14.800000000000002,
+    "rh_pct": 99.90000000000002,
+    "lux": 5173.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 12,
+   "date": "2025-03-02T09:00:00Z",
+   "P": [
+    100894
+   ],
+   "T": [
+    14.8
+   ],
+   "RH": [
+    97.4
+   ],
+   "L": [
+    23428
+   ],
+   "P_true_future": 100836.755,
+   "expected_means": {
+    "p_pa": 100894.0,
+    "t_c": 14.800000000000002,
+    "rh_pct": 97.40000000000002,
+    "lux": 23428.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 13,
+   "date": "2025-03-02T10:00:00Z",
+   "P": [
+    100850
+   ],
+   "T": [
+    16.8
+   ],
+   "RH": [
+    85.6
+   ],
+   "L": [
+    40072
+   ],
+   "P_true_future": 100758.0,
+   "expected_means": {
+    "p_pa": 100850.0,
+    "t_c": 16.8,
+    "rh_pct": 85.59999999999998,
+    "lux": 40072.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 14,
+   "date": "2025-03-02T11:00:00Z",
+   "P": [
+    100849
+   ],
+   "T": [
+    18.1
+   ],
+   "RH": [
+    78.7
+   ],
+   "L": [
+    69828
+   ],
+   "P_true_future": 100698.43,
+   "expected_means": {
+    "p_pa": 100849.0,
+    "t_c": 18.1,
+    "rh_pct": 78.7,
+    "lux": 69828.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 15,
+   "date": "2025-03-02T12:00:00Z",
+   "P": [
+    100838
+   ],
+   "T": [
+    19.8
+   ],
+   "RH": [
+    67.1
+   ],
+   "L": [
+    75491
+   ],
+   "P_true_future": 100629.224,
+   "expected_means": {
+    "p_pa": 100838.0,
+    "t_c": 19.8,
+    "rh_pct": 67.1,
+    "lux": 75491.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 16,
+   "date": "2025-03-02T13:00:00Z",
+   "P": [
+    100744
+   ],
+   "T": [
+    20.2
+   ],
+   "RH": [
+    68.2
+   ],
+   "L": [
+    83399
+   ],
+   "P_true_future": 100579.144,
+   "expected_means": {
+    "p_pa": 100744.0,
+    "t_c": 20.2,
+    "rh_pct": 68.2,
+    "lux": 83399.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 17,
+   "date": "2025-03-02T14:00:00Z",
+   "P": [
+    100718
+   ],
+   "T": [
+    19.8
+   ],
+   "RH": [
+    66.4
+   ],
+   "L": [
+    82458
+   ],
+   "P_true_future": 100617.78,
+   "expected_means": {
+    "p_pa": 100718.0,
+    "t_c": 19.8,
+    "rh_pct": 66.4,
+    "lux": 82458.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 18,
+   "date": "2025-03-02T15:00:00Z",
+   "P": [
+    100643
+   ],
+   "T": [
+    20.7
+   ],
+   "RH": [
+    63.2
+   ],
+   "L": [
+    71499
+   ],
+   "P_true_future": 100626.825,
+   "expected_means": {
+    "p_pa": 100643.0,
+    "t_c": 20.7,
+    "rh_pct": 63.20000000000001,
+    "lux": 71499.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 19,
+   "date": "2025-03-02T16:00:00Z",
+   "P": [
+    100576
+   ],
+   "T": [
+    20.1
+   ],
+   "RH": [
+    68.1
+   ],
+   "L": [
+    61196
+   ],
+   "P_true_future": 100695.624,
+   "expected_means": {
+    "p_pa": 100576.0,
+    "t_c": 20.1,
+    "rh_pct": 68.1,
+    "lux": 61196.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 20,
+   "date": "2025-03-02T17:00:00Z",
+   "P": [
+    100614
+   ],
+   "T": [
+    19.6
+   ],
+   "RH": [
+    73.7
+   ],
+   "L": [
+    39265
+   ],
+   "P_true_future": 100744.84,
+   "expected_means": {
+    "p_pa": 100614.0,
+    "t_c": 19.6,
+    "rh_pct": 73.7,
+    "lux": 39265.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 21,
+   "date": "2025-03-02T18:00:00Z",
+   "P": [
+    100645
+   ],
+   "T": [
+    19.2
+   ],
+   "RH": [
+    78.9
+   ],
+   "L": [
+    18564
+   ],
+   "P_true_future": 100823.89,
+   "expected_means": {
+    "p_pa": 100645.0,
+    "t_c": 19.2,
+    "rh_pct": 78.9,
+    "lux": 18564.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 22,
+   "date": "2025-03-02T19:00:00Z",
+   "P": [
+    100716
+   ],
+   "T": [
+    18.5
+   ],
+   "RH": [
+    79.0
+   ],
+   "L": [
+    2264
+   ],
+   "P_true_future": 100893.51,
+   "expected_means": {
+    "p_pa": 100716.0,
+    "t_c": 18.5,
+    "rh_pct": 79.0,
+    "lux": 2264.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 23,
+   "date": "2025-03-02T20:00:00Z",
+   "P": [
+    100734
+   ],
+   "T": [
+    16.6
+   ],
+   "RH": [
+    80.1
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100912.506,
+   "expected_means": {
+    "p_pa": 100734.0,
+    "t_c": 16.6,
+    "rh_pct": 80.1,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 24,
+   "date": "2025-03-02T21:00:00Z",
+   "P": [
+    100811
+   ],
+   "T": [
+    17.3
+   ],
+   "RH": [
+    85.1
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100892.017,
+   "expected_means": {
+    "p_pa": 100811.0,
+    "t_c": 17.3,
+    "rh_pct": 85.1,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 25,
+   "date": "2025-03-02T22:00:00Z",
+   "P": [
+    100890
+   ],
+   "T": [
+    17.7
+   ],
+   "RH": [
+    88.4
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100871.0,
+   "expected_means": {
+    "p_pa": 100890.0,
+    "t_c": 17.7,
+    "rh_pct": 88.40000000000002,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 26,
+   "date": "2025-03-02T23:00:00Z",
+   "P": [
+    100918
+   ],
+   "T": [
+    16.0
+   ],
+   "RH": [
+    91.3
+   ],
+   "L": [
+    0
+   ],
+   "P_true_future": 100781.085,
+   "expected_means": {
+    "p_pa": 100918.0,
+    "t_c": 16.0,
+    "rh_pct": 91.3,
+    "lux": 0.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  }
+ ]
+}

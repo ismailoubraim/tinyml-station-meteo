@@ -1,0 +1,23 @@
+{
+  "val_out_of_range_inputs": {
+    "P_t": 1,
+    "dP_1h": 3,
+    "dP_3h": 2,
+    "T_t": 0,
+    "dT_3h": 0,
+    "RH_t": 0,
+    "dRH_3h": 1,
+    "lux_t": 0,
+    "lux_mean_3h": 0
+  },
+  "val_out_of_range_share": 8.86053517632465e-05,
+  "output_step_pa": 1.8721150602405658,
+  "float32_vs_keras_max_abs_pa": 0.0001289988878470943,
+  "int8_vs_float32_mean_abs_pa": 3.108206728961278,
+  "int8_vs_float32_max_abs_pa": 41.19289011942898,
+  "val_mae_pa": {
+    "keras": 52.93443919217407,
+    "tflite_float32": 52.93443965672167,
+    "tflite_int8": 53.165638528091236
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "float32": {
+    "input": {
+      "name": "serving_default_args_0:0",
+      "dtype": "float32",
+      "shape": [
+        1,
+        9
+      ],
+      "scale": 0.0,
+      "zero_point": 0
+    },
+    "output": {
+      "name": "StatefulPartitionedCall_1:0",
+      "dtype": "float32",
+      "shape": [
+        1,
+        1
+      ],
+      "scale": 0.0,
+      "zero_point": 0
+    },
+    "operators": [
+      "FULLY_CONNECTED"
+    ],
+    "size_bytes": 3572
+  },
+  "int8": {
+    "input": {
+      "name": "serving_default_args_0:0",
+      "dtype": "int8",
+      "shape": [
+        1,
+        9
+      ],
+      "scale": 0.027728362008929253,
+      "zero_point": -7
+    },
+    "output": {
+      "name": "StatefulPartitionedCall_1:0",
+      "dtype": "int8",
+      "shape": [
+        1,
+        1
+      ],
+      "scale": 0.015570378862321377,
+      "zero_point": 12
+    },
+    "operators": [
+      "FULLY_CONNECTED"
+    ],
+    "size_bytes": 3448
+  },
+  "representative_dataset": {
+    "source": "TRAIN",
+    "n_samples": 300,
+    "seed": 42
+  },
+  "input_conversion": "q = clip(round(x_norm / scale) + zero_point, -128, 127)",
+  "output_conversion": "y_norm = (q - zero_point) * scale ; dP = y_norm * target_std + target_mean"
+}

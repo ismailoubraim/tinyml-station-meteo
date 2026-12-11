@@ -1,0 +1,39 @@
+# Généré par src/make_scenarios.py — ne pas modifier à la main.
+# Heures 0-2 : DEMARRAGE attendu ; heure 3 : première prédiction
+name: 'Demarrage : historique incomplet'
+version: 1
+author: 'Projet TinyML 39'
+steps:
+  - wait-serial: 'PRET'
+  - set-control: { part-id: bmp1, name: pressure, value: 101341 }
+  - set-control: { part-id: ldr1, name: lux, value: 30796 }
+  - set-control: { part-id: dht1, name: temperature, value: 23.1 }
+  - set-control: { part-id: bmp1, name: temperature, value: 23.1 }
+  - set-control: { part-id: dht1, name: humidity, value: 73.7 }
+  - wait-serial: 'ETAT,0,DEMARRAGE'
+  - set-control: { part-id: bmp1, name: pressure, value: 101335 }
+  - set-control: { part-id: ldr1, name: lux, value: 57850 }
+  - set-control: { part-id: dht1, name: temperature, value: 25.1 }
+  - set-control: { part-id: bmp1, name: temperature, value: 25.1 }
+  - set-control: { part-id: dht1, name: humidity, value: 73.8 }
+  - wait-serial: 'ETAT,1,DEMARRAGE'
+  - set-control: { part-id: bmp1, name: pressure, value: 101349 }
+  - set-control: { part-id: ldr1, name: lux, value: 68465 }
+  - set-control: { part-id: dht1, name: temperature, value: 26.4 }
+  - set-control: { part-id: bmp1, name: temperature, value: 26.4 }
+  - set-control: { part-id: dht1, name: humidity, value: 65.3 }
+  - delay: 300ms
+  - take-screenshot: { part-id: oled1, save-to: 'screenshots/oled_demarrage.png' }
+  - wait-serial: 'ETAT,2,DEMARRAGE'
+  - set-control: { part-id: bmp1, name: pressure, value: 101370 }
+  - set-control: { part-id: ldr1, name: lux, value: 83839 }
+  - set-control: { part-id: dht1, name: temperature, value: 28 }
+  - set-control: { part-id: bmp1, name: temperature, value: 28 }
+  - set-control: { part-id: dht1, name: humidity, value: 61.7 }
+  - wait-serial: 'ETAT,3,OK'
+  - set-control: { part-id: bmp1, name: pressure, value: 101329 }
+  - set-control: { part-id: ldr1, name: lux, value: 88591 }
+  - set-control: { part-id: dht1, name: temperature, value: 27 }
+  - set-control: { part-id: bmp1, name: temperature, value: 27 }
+  - set-control: { part-id: dht1, name: humidity, value: 61.7 }
+  - wait-serial: 'ETAT,4,OK'

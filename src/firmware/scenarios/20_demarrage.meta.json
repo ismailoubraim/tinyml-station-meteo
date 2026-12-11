@@ -1,0 +1,139 @@
+{
+ "name": "20_demarrage",
+ "title": "Demarrage : historique incomplet",
+ "notes": "Heures 0-2 : DEMARRAGE attendu ; heure 3 : première prédiction",
+ "hour_ms": 6000,
+ "n_hours": 5,
+ "truth_valid": true,
+ "sim_time_s": 35.0,
+ "screenshots": {
+  "1": "oled_demarrage.png"
+ },
+ "hours": [
+  {
+   "k": 0,
+   "date": "2025-06-10T08:00:00Z",
+   "P": [
+    101341
+   ],
+   "T": [
+    23.1
+   ],
+   "RH": [
+    73.7
+   ],
+   "L": [
+    30796
+   ],
+   "P_true_future": 101365.186,
+   "expected_means": {
+    "p_pa": 101341.0,
+    "t_c": 23.100000000000005,
+    "rh_pct": 73.7,
+    "lux": 30796.0,
+    "valid": true
+   },
+   "expected_state": "DEMARRAGE"
+  },
+  {
+   "k": 1,
+   "date": "2025-06-10T09:00:00Z",
+   "P": [
+    101335
+   ],
+   "T": [
+    25.1
+   ],
+   "RH": [
+    73.8
+   ],
+   "L": [
+    57850
+   ],
+   "P_true_future": 101315.735,
+   "expected_means": {
+    "p_pa": 101335.0,
+    "t_c": 25.100000000000005,
+    "rh_pct": 73.8,
+    "lux": 57850.0,
+    "valid": true
+   },
+   "expected_state": "DEMARRAGE"
+  },
+  {
+   "k": 2,
+   "date": "2025-06-10T10:00:00Z",
+   "P": [
+    101349
+   ],
+   "T": [
+    26.4
+   ],
+   "RH": [
+    65.3
+   ],
+   "L": [
+    68465
+   ],
+   "P_true_future": 101276.97,
+   "expected_means": {
+    "p_pa": 101349.0,
+    "t_c": 26.399999999999995,
+    "rh_pct": 65.3,
+    "lux": 68465.0,
+    "valid": true
+   },
+   "expected_state": "DEMARRAGE"
+  },
+  {
+   "k": 3,
+   "date": "2025-06-10T11:00:00Z",
+   "P": [
+    101370
+   ],
+   "T": [
+    28.0
+   ],
+   "RH": [
+    61.7
+   ],
+   "L": [
+    83839
+   ],
+   "P_true_future": 101228.41,
+   "expected_means": {
+    "p_pa": 101370.0,
+    "t_c": 28.0,
+    "rh_pct": 61.70000000000001,
+    "lux": 83839.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  },
+  {
+   "k": 4,
+   "date": "2025-06-10T12:00:00Z",
+   "P": [
+    101329
+   ],
+   "T": [
+    27.0
+   ],
+   "RH": [
+    61.7
+   ],
+   "L": [
+    88591
+   ],
+   "P_true_future": 101178.16,
+   "expected_means": {
+    "p_pa": 101329.0,
+    "t_c": 27.0,
+    "rh_pct": 61.70000000000001,
+    "lux": 88591.0,
+    "valid": true
+   },
+   "expected_state": "OK"
+  }
+ ]
+}

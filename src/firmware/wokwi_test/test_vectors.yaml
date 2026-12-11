@@ -1,0 +1,8 @@
+# Vérification : les 10 vecteurs de test doivent tous passer (comparaison avec Python embarquée dans le firmware).
+name: 'Vecteurs de test (artifacts/test_vectors.json)'
+version: 1
+author: 'Projet TinyML 39'
+steps:
+  - wait-serial: 'TEST_VECTORS,RESULT,PASS,10/10'
+  - delay: 300ms
+  - take-screenshot: { part-id: oled1, save-to: 'oled_vecteurs_test.png' }

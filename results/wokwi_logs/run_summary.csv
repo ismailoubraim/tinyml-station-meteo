@@ -1,0 +1,14 @@
+scenario,exit_code,wall_s,date_utc
+test_vectors,0,18,2026-12-10T23:24:13Z
+10_test_48h_partie1,1,130,2026-12-10T23:26:23Z
+11_test_48h_partie2,1,143,2026-12-10T23:28:46Z
+20_demarrage,1,29,2026-12-10T23:29:15Z
+21_bruit,0,148,2026-12-10T23:31:43Z
+22_valeur_limite,0,134,2026-12-10T23:33:57Z
+23_defaut_dht22,1,69,2026-12-10T23:35:06Z
+24_transition_rapide,0,116,2026-12-10T23:37:02Z
+10_test_48h_partie1,0,240,2026-12-10T23:41:25Z
+11_test_48h_partie2,0,233,2026-12-10T23:45:18Z
+20_demarrage,0,50,2026-12-10T23:46:08Z
+23_defaut_dht22,0,109,2026-12-10T23:47:57Z
+20_demarrage,0,62,2026-12-11T01:16:30Z

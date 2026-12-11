@@ -1,0 +1,4 @@
+set,pressure_pa_mean,pressure_pa_std,temperature_c_mean,temperature_c_std,humidity_pct_mean,humidity_pct_std,lux_mean,lux_std
+TRAIN,101193.850,437.248,23.647,6.412,57.481,23.634,28417.428,36472.914
+VAL,101195.695,489.032,23.245,5.379,61.176,24.043,27969.366,36084.594
+TEST,101196.158,390.945,22.626,6.317,64.433,21.785,28065.379,36166.063

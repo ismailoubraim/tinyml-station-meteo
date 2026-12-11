@@ -1,0 +1,9 @@
+method,set,mae_pa,rmse_pa,size_bytes,pc_infer_median_us,pc_infer_p95_us,pc_startup_median_us,events_real,events_detected,missed,false_alarms,recall,precision,beats_persistence_mae
+keras,TEST,54.108,69.252,30995,4263.390,6751.340,,2040,1262,778,380,0.619,0.769,True
+tflite_float32,TEST,54.108,69.252,3572,4.735,14.754,109.281,2040,1262,778,380,0.619,0.769,True
+tflite_int8,TEST,54.255,69.419,3448,18.444,58.756,105.251,2040,1232,808,349,0.604,0.779,True
+persistance,TEST,102.395,123.181,0,,,,2040,0,2040,0,0.000,0.000,False
+tendance_3h,TEST,143.581,169.971,0,,,,2040,439,1601,1604,0.215,0.215,False
+regression_lineaire,TEST,66.878,83.570,40,,,,2040,970,1070,388,0.475,0.714,True
+maree_heure,TEST,47.761,61.118,96,,,,2040,1190,850,270,0.583,0.815,True
+maree_heure_mois,TEST,43.607,55.877,1152,,,,2040,1445,595,381,0.708,0.791,True

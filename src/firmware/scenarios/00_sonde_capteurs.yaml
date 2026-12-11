@@ -1,0 +1,15 @@
+# Sonde : vérifie que DHT22, BMP180 et LDR sont pilotables par scénario, et le comportement de la LDR à 100 000 lux.
+name: 'Sonde capteurs pilotables'
+version: 1
+author: 'Projet TinyML 39'
+steps:
+  - set-control: { part-id: bmp1, name: pressure, value: 101234 }
+  - set-control: { part-id: bmp1, name: temperature, value: 21.5 }
+  - set-control: { part-id: dht1, name: temperature, value: 31.4 }
+  - set-control: { part-id: dht1, name: humidity, value: 55.5 }
+  - set-control: { part-id: ldr1, name: lux, value: 100000 }
+  - wait-serial: 'ETAT,0,DEMARRAGE'
+  - set-control: { part-id: dht1, name: temperature, value: 12.3 }
+  - set-control: { part-id: dht1, name: humidity, value: 88.8 }
+  - set-control: { part-id: ldr1, name: lux, value: 350 }
+  - wait-serial: 'ETAT,1,DEMARRAGE'

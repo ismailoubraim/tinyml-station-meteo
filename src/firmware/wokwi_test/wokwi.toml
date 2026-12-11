@@ -1,0 +1,4 @@
+# Projet Wokwi du mode vérification (vecteurs de test) — firmware compilé par : pio run -e esp32dev_test
+[wokwi]
+version = 1
+firmware = '../.pio/build/esp32dev_test/firmware.bin'
